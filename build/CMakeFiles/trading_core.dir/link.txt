@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtrading_core.a CMakeFiles/trading_core.dir/src/csv_src.cpp.o CMakeFiles/trading_core.dir/src/engine.cpp.o CMakeFiles/trading_core.dir/src/main.cpp.o
+/usr/bin/ranlib libtrading_core.a

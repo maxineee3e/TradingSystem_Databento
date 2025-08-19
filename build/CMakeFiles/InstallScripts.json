@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/maxine/TradingSystem_Databento/build/cmake_install.cmake",
+		"/Users/maxine/TradingSystem_Databento/build/tools/data_download/cmake_install.cmake",
+		"/Users/maxine/TradingSystem_Databento/build/databento/cmake_install.cmake",
+		"/Users/maxine/TradingSystem_Databento/build/_deps/json-build/cmake_install.cmake",
+		"/Users/maxine/TradingSystem_Databento/build/_deps/httplib-build/cmake_install.cmake",
+		"/Users/maxine/TradingSystem_Databento/build/_deps/date_src-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
